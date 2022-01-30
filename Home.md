@@ -5,12 +5,11 @@ Mockups Miro Board:
 # Features
 ## Roles
 
-1. Admin
 1. User
 1. Anynom
 
 ## User Tags
-
+1. Admin
 1. Caster
 1. Moderators
 1. technician
