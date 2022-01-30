@@ -14,7 +14,7 @@ Events are streams that need stuff. So they have the following attributes:
 1. (optional) closeDateUTC - date when no more people can assign to the event (if optional, execDateUTC == closeDateUTC)
 1. game - which game will be played
 1. description - a description what is needed
-1. list of stuff - stuff that is needed (type plus amount of people)
+1. list of stuff - stuff that is needed, minimum and dream amount of people can be specified, if minimun is reached, then the event is marked as ready
 
 ## Stuff
 
