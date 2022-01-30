@@ -1,7 +1,9 @@
 Mockups Miro Board:
 * https://miro.com/app/board/uXjVOR9YzIQ=/
 
-# Events
+# Features
+
+## Events
 
 Events are streams that need stuff. So they have the following attributes:
 1. name - events name
@@ -12,11 +14,10 @@ Events are streams that need stuff. So they have the following attributes:
 1. description - a description what is needed
 1. list of stuff - stuff that is needed (type plus amount of people)
 
-# Stuff
+## Stuff
 
 Stuff is an object that represents people that help in a stream. Stuff is defined by users that have the corresponding role
 
-# Features
 ## Roles
 
 1. User
