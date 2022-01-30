@@ -6,6 +6,8 @@ Mockups Miro Board:
 ## Events
 
 Events are streams that need stuff. So they have the following attributes:
+1. eventId - unique id
+1. eventOwnerId - user id who created the event
 1. name - events name
 1. postedDateUTC - when the event was posted
 1. execDateUTC - date when the event happens
@@ -17,6 +19,13 @@ Events are streams that need stuff. So they have the following attributes:
 ## Stuff
 
 Stuff is an object that represents people that help in a stream. Stuff is defined by users that have the corresponding role
+
+## Assign request
+Request to be assigned to an event
+
+1. eventId - event the user want to be assigned to
+1. userId - own userId
+1. stuffRole - role that the user want to be
 
 ## Roles
 
